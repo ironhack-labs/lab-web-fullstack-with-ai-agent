@@ -1,0 +1,27 @@
+# Entorno virtual
+venv/
+.venv/
+
+# Variables de entorno — NUNCA al repositorio
+.env
+
+# Base de datos vectorial — se regenera con ingestar.py
+chroma_db/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Archivos generados
+casos_escalados.json
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
