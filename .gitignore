@@ -1,0 +1,8 @@
+.env
+chroma_db/
+casos_escalados.json
+__pycache__/
+*.pyc
+venv/
+node_modules/
+dist/
