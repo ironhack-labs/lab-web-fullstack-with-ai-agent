@@ -1,0 +1,13 @@
+node_modules
+dist
+
+# Entornos
+.env
+backend/.env
+frontend/.env
+
+# Generados en runtime
+backend/casos.json
+
+# Sistema
+.DS_Store
