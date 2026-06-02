@@ -1,0 +1,15 @@
+backend/.env
+backend/__pycache__/
+backend/venv/
+backend/chroma_db/
+backend/ingestar.py
+backend/data/
+frontend/node_modules/
+frontend/nppBackup/
+frontend/.env
+frontend/public/
+frontend/eslint.config.js
+frontend/index.html
+frontend/package-lock.json
+frontend/README.md
+frontend/vite.config.js
