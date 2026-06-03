@@ -1,0 +1,9 @@
+backend/.env
+backend/chroma_db/
+backend/venv/
+backend/**/__pycache__/
+backend/**/*.pyc
+backend/casos_escalados.json
+frontend/.env
+frontend/node_modules/
+frontend/dist/

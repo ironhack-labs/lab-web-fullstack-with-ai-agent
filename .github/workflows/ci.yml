@@ -1,0 +1,31 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Instalar dependencias
+        run: pip install -r backend/requirements.txt pytest httpx
+
+      - name: Ejecutar tests
+        env:
+          OPENAI_API_KEY: "fake-key-for-tests"
+          DEMO_TOKEN: "demo-token-12345"
+          ALLOWED_ORIGINS: "http://localhost:5173"
+        run: |
+          cd backend
+          pytest -v --tb=short
